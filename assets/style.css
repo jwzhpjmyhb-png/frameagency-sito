@@ -464,3 +464,6 @@ body.menu-lock{position:fixed;left:0;right:0;width:100%;overflow:hidden}
 @media (max-width:760px){.shopgal{grid-template-columns:1fr 1fr}.shopgal figure:first-child{grid-column:1/-1}}
 .cta-proof{margin:16px 0 0;font-size:14px;line-height:1.5;color:var(--dim)}.cta-proof a{color:var(--lime);text-decoration:underline;text-underline-offset:3px}
 .stat b .lungo{font-size:.7em}@media (max-width:340px){.stat b{font-size:27px}}
+
+.prose p a:not(.lime):not(.btn){color:var(--fg,#fff);text-decoration:underline;text-decoration-color:#A4F816;text-underline-offset:4px}
+.phero .lead a{color:inherit;text-decoration:underline;text-decoration-color:#A4F816;text-underline-offset:4px}

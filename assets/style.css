@@ -467,3 +467,9 @@ body.menu-lock{position:fixed;left:0;right:0;width:100%;overflow:hidden}
 
 .prose p a:not(.lime):not(.btn){color:var(--fg,#fff);text-decoration:underline;text-decoration-color:#A4F816;text-underline-offset:4px}
 .phero .lead a{color:inherit;text-decoration:underline;text-decoration-color:#A4F816;text-underline-offset:4px}
+
+/* titoli dei casi: parole lunghe («visualizzazioni.») intere anche sui telefoni piccoli */
+@media (max-width:430px){.phero h1{font-size:min(40px,9.4vw)}}
+/* riquadri con tre numeri: niente colonna vuota */
+@media (min-width:861px){.stats:has(>.stat:nth-child(3):last-child){grid-template-columns:repeat(3,1fr)}}
+@media (max-width:860px){.stats>.stat:nth-child(3):last-child{grid-column:1/-1;border-right:0}}

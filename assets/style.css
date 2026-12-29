@@ -473,3 +473,8 @@ body.menu-lock{position:fixed;left:0;right:0;width:100%;overflow:hidden}
 /* riquadri con tre numeri: niente colonna vuota */
 @media (min-width:861px){.stats:has(>.stat:nth-child(3):last-child){grid-template-columns:repeat(3,1fr)}}
 @media (max-width:860px){.stats>.stat:nth-child(3):last-child{grid-column:1/-1;border-right:0}}
+/* pulsanti dei prezzi sempre dentro il riquadro */
+.price .btn{max-width:100%;box-sizing:border-box;justify-content:center}
+@media (min-width:861px){.price .btn{padding-left:12px;padding-right:12px;font-size:13px;letter-spacing:0;gap:8px;white-space:nowrap}}
+/* tabelle degli articoli intere anche sui telefoni piccoli */
+@media (max-width:430px){.art th,.art td{padding:10px 6px}.art th{font-size:11px;letter-spacing:.02em}.art table{font-size:15px}}
